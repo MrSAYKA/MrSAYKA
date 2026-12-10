@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3b73,100:58a6ff&height=200&section=header&text=Abdelrahman%20Galal&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Aspiring%20Software%20Developer%20%C2%B7%20Cybersecurity%20Enthusiast&descAlignY=56&descSize=18" width="100%" alt="Abdelrahman Galal" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+for+the+web;Breaking+things+to+learn;Planning+my+own+Jarvis" alt="Building for the web. Breaking things to learn. Planning my own Jarvis." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=sudo+make+me+a+developer;Breaking+things+to+learn;Building+my+own+Jarvis" alt="sudo make me a developer. Breaking things to learn. Building my own Jarvis." />
 
 📍 Based in Germany
 
