@@ -1,9 +1,12 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Abdelrahman+Galal;Aspiring+Software+Developer;Cybersecurity+Enthusiast" alt="Hi, I'm Abdelrahman Galal" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3b73,100:58a6ff&height=200&section=header&text=Abdelrahman%20Galal&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Aspiring%20Software%20Developer%20%C2%B7%20Cybersecurity%20Enthusiast&descAlignY=56&descSize=18" width="100%" alt="Abdelrahman Galal" />
 
-**Aspiring Software Developer · Cybersecurity Enthusiast · Based in Germany**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+for+the+web;Breaking+things+to+learn;Planning+my+own+Jarvis" alt="Building for the web. Breaking things to learn. Planning my own Jarvis." />
 
+📍 Based in Germany
+
+<a href="https://www.linkedin.com/in/mrsayka/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/mrsaykaa/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="mailto:abdelrahman.galal1k@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/MrSAYKA"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -116,9 +119,12 @@ I'm planning a personal AI assistant a project that has been eating my mind for 
 
 Open to collaborations, study buddies, and conversations about web dev or security.
 
+<a href="https://www.linkedin.com/in/mrsayka/"><img src="https://img.shields.io/badge/mrsayka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn mrsayka" /></a>
 <a href="https://www.instagram.com/mrsaykaa/"><img src="https://img.shields.io/badge/@mrsaykaa-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @mrsaykaa" /></a>
 <a href="mailto:abdelrahman.galal1k@gmail.com"><img src="https://img.shields.io/badge/abdelrahman.galal1k@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="abdelrahman.galal1k@gmail.com" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=MrSAYKA&style=flat-square&color=58A6FF" alt="Profile views" />
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f3b73,100:0d1117&height=120&section=footer" width="100%" alt="" />
