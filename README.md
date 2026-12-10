@@ -85,7 +85,7 @@ I'm a computer science student at IU International University who likes building
 
 ### Up Next: My Own AI Assistant
 
-I'm planning a personal AI assistant built from the ground up — a project that pulls together everything above: a clean web interface, a solid backend, and security taken seriously from day one.
+I'm planning a personal AI assistant a project that has been eating my mind for a while now. Yes it's inspired from Jarvis in the Iron Man movie. An AI Assistant that runs locally, keeps my data private and can do it ALL.
 
 ---
 
