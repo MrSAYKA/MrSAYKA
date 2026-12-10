@@ -14,12 +14,11 @@
 
 ## About Me
 
-I'm a computer science student at IU International University who likes building things for the web and figuring out how they can break. Most of my time goes into full-stack projects with Vue, TypeScript and Node.js, and the rest goes into Python scripts that automate the boring parts. On the side, I'm digging into cybersecurity: how systems are attacked, and how to build software that holds up.
+I'm a computer science student at IU International University who likes building things for the web and figuring out how they can break. Most of my time Goes into full-stack projects with Vue, TypeScript and Node.js. When I am not working or creating content, digging into cybersecurity: how systems are attacked, and how to build software that holds up.
 
 - 🛠️ Building full-stack web apps with **Vue + TypeScript + Express**
 - 🔐 Learning cybersecurity alongside development
 - 🐍 Automating data collection with **Python + Selenium**
-- 💬 Ask me about **Vue, TypeScript, Python or web scraping**
 
 ---
 
